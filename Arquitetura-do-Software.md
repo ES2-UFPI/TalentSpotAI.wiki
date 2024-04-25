@@ -1,5 +1,5 @@
 # Visão Geral
-O projeto TalentSpot AI 1.0 adota uma abordagem de arquitetura em camadas para separar as responsabilidades da aplicação, facilitar a manutenção, e permitir a escalabilidade. A camada de apresentação é construída com React e Typescript, proporcionando uma interface rica e interativa para os usuários finais. A comunicação com o servidor é realizada através de uma Fachada (Facade) que abstrai as complexidades da camada de back-end, fornecendo um ponto de acesso simplificado para as operações de dados. No back-end, Django e Python são utilizados para processar requisições, executar a lógica de negócios com suporte de inteligência artificial, e interagir com o banco de dados MySQL, responsável pelo armazenamento e recuperação de dados persistentes. Essa separação clara entre as camadas possibilita que cada parte da aplicação seja desenvolvida, testada e gerenciada de forma independente, melhorando a eficiência e a qualidade do software.
+O projeto TalentSpot AI adota uma abordagem de arquitetura em camadas para separar as responsabilidades da aplicação, facilitar a manutenção, e permitir a escalabilidade. A camada de apresentação é construída com React e Typescript, proporcionando uma interface rica e interativa para os usuários finais. A comunicação com o servidor é realizada através de uma Fachada (Facade) que abstrai as complexidades da camada de back-end, fornecendo um ponto de acesso simplificado para as operações de dados. No back-end, Django e Python são utilizados para processar requisições, executar a lógica de negócios com suporte de inteligência artificial, e interagir com o banco de dados MySQL, responsável pelo armazenamento e recuperação de dados persistentes. Essa separação clara entre as camadas possibilita que cada parte da aplicação seja desenvolvida, testada e gerenciada de forma independente, melhorando a eficiência e a qualidade do software.
 
 ![image](https://github.com/EnhoDragneel/Arquitetura-do-Software/assets/41177506/d89a2366-6308-4ec5-bb17-9e713caa5026)
 
@@ -15,7 +15,7 @@ A Fachada (Facade) serve como uma interface unificada entre o front-end e o back
 O back-end atuará como uma camada lógica essencial, processando as operações definidas nas consultas e mutações GraphQL enviadas pelo front-end. Ele será responsável por executar a lógica de negócios, realizar a interface com o banco de dados para buscar ou armazenar dados e aplicar algoritmos de inteligência artificial para análise e extração de informações de currículos. Utilizando Django e Python, o back-end proporcionará uma implementação robusta do GraphQL, permitindo a definição de esquemas e resolvers que mapeiam as operações GraphQL para a lógica de negócios necessária. Na camada de back-end, um modelo de processamento de linguagem natural (NLP) será integrado para analisar currículos e extrair dados estruturados de textos não estruturados, contribuindo para uma categorização automática de habilidades e experiências
 
 ### Banco de Dados
-Armazenar e gerenciar os dados essenciais para a aplicação, como informações de usuário, dados de autenticação e qualquer outro dado necessário para a operação do TalentSpot AI 1.0. O MySQL será usado por sua confiabilidade e suporte robusto a transações, ideal para aplicações que requerem consistência e integridade dos dados. O design será orientado para a eficiência em consultas, utilizando práticas como normalização para eliminar redundâncias e índices para acelerar as buscas.
+Armazenar e gerenciar os dados essenciais para a aplicação, como informações de usuário, dados de autenticação e qualquer outro dado necessário para a operação do TalentSpot AI. O MySQL será usado por sua confiabilidade e suporte robusto a transações, ideal para aplicações que requerem consistência e integridade dos dados. O design será orientado para a eficiência em consultas, utilizando práticas como normalização para eliminar redundâncias e índices para acelerar as buscas.
 
 ### Padrões de projeto
 #### Facade
@@ -62,7 +62,7 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 |Banco de dados| [Render](https://render.com/)  |
 
 # Resumo
-Podemos resumir os principais pontos da arquitetura do TalentSpot AI 1.0:
+Podemos resumir os principais pontos da arquitetura do TalentSpot AI:
 
 - Camadas distintas para Apresentação (Cliente), Fachada (GraphQL), Negócios (Lógica), e Dados;
 - A fachada do GraphQL simplifica a interação do Cliente com a lógica de negócio complexa;
