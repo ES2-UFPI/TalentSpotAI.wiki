@@ -1,6 +1,6 @@
 # Figma
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/4391aa2c-ca6a-4301-9bf1-266bdaf29e58)
+![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/fc0d1970-c7c5-4ca7-823b-272c5ffb8d45)
 
 ## 1. Preparação do Ambiente de Trabalho
 
