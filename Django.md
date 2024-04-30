@@ -106,7 +106,7 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-2. Será aberto um servidor no endenderço http://localhost:8000.
+2. Será aberto um servidor no endereço http://localhost:8000.
 
 ### 2.6 Limpar Banco de Dados
 
