@@ -1,0 +1,1 @@
+Nesta página estão os tutoriais acerca das tecnologias usadas no desenvolvimento do TalentSpot AI
