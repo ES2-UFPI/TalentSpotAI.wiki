@@ -18,7 +18,7 @@ Para começar a trabalhar com PostgreSQL, é necessário configurar o ambiente d
 
 4. Para verificar se o PostgreSQL foi instalado corretamente, abra o console do PostgreSQL (psql) ou utilize uma ferramenta gráfica como pgAdmin para se conectar ao servidor.
 
-## 2. Exemplos (Como Usar)
+## 2. Exemplos de Como Usar
 
 ### Exemplo Básico (Hello World em SQL):
 
