@@ -119,9 +119,9 @@ if __name__ == '__main__':
     app.run(debug=True)
 ```
 
-## Outros Comandos Presentes no SQL
+## 3. Outros Comandos Presentes no PostgreSQL
 
-Os comandos a seguir são aqueles mais comumente usados no uso de banco de dados do MySQL.
+Os comandos a seguir são aqueles mais comumente usados.
 
 1. **Conectar ao Banco de Dados**:
    ```sql
