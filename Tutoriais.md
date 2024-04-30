@@ -117,4 +117,91 @@ if __name__ == '__main__':
     app.run(debug=True)
 ```
 
-Certifique-se de adaptar esses exemplos às suas necessidades específicas, como nomes de tabelas, campos e configurações de conexão. Além disso, lembre-se de praticar a segurança, como a utilização de prepared statements para evitar ataques de injeção de SQL.
+## Outros Comandos Presentes no SQL
+
+Os comandos a seguir são aqueles mais comumente usados no uso de banco de dados do MySQL.
+
+1. **Conectar ao Banco de Dados**:
+   ```sql
+   psql -U nome_do_usuario -d nome_do_banco_de_dados -h host -p porta
+   ```
+
+2. **Criar um Banco de Dados**:
+   ```sql
+   CREATE DATABASE nome_do_banco_de_dados;
+   ```
+
+3. **Excluir um Banco de Dados**:
+   ```sql
+   DROP DATABASE nome_do_banco_de_dados;
+   ```
+
+8. **Criar uma Tabela**:
+   ```sql
+   CREATE TABLE nome_da_tabela (
+       coluna1 tipo_de_dado1,
+       coluna2 tipo_de_dado2,
+       ...
+   );
+   ```
+
+9. **Excluir uma Tabela**:
+   ```sql
+   DROP TABLE nome_da_tabela;
+   ```
+
+10. **Inserir Dados em uma Tabela**:
+    ```sql
+    INSERT INTO nome_da_tabela (coluna1, coluna2, ...) VALUES (valor1, valor2, ...);
+    ```
+
+11. **Selecionar Dados de uma Tabela**:
+    ```sql
+    SELECT * FROM nome_da_tabela;
+    ```
+
+12. **Atualizar Dados em uma Tabela**:
+    ```sql
+    UPDATE nome_da_tabela SET coluna1 = novo_valor WHERE condição;
+    ```
+
+13. **Excluir Dados de uma Tabela**:
+    ```sql
+    DELETE FROM nome_da_tabela WHERE condição;
+    ```
+
+14. **Criar um Índice**:
+    ```sql
+    CREATE INDEX nome_do_indice ON nome_da_tabela (coluna);
+    ```
+
+15. **Excluir um Índice**:
+    ```sql
+    DROP INDEX nome_do_indice;
+    ```
+
+16. **Criar uma Sequência (Serial)**:
+    ```sql
+    CREATE SEQUENCE nome_da_sequencia START valor_inicial;
+    ```
+
+17. **Alterar uma Sequência (Serial)**:
+    ```sql
+    ALTER SEQUENCE nome_da_sequencia RESTART WITH novo_valor;
+    ```
+
+18. **Renomear uma Tabela**:
+    ```sql
+    ALTER TABLE nome_da_tabela RENAME TO novo_nome;
+    ```
+
+19. **Renomear uma Coluna**:
+    ```sql
+    ALTER TABLE nome_da_tabela RENAME COLUMN nome_antigo TO novo_nome;
+    ```
+
+20. **Adicionar uma Coluna**:
+    ```sql
+    ALTER TABLE nome_da_tabela ADD nome_da_coluna tipo_de_dado;
+    ```
+
