@@ -18,7 +18,7 @@ Para começar a trabalhar com PostgreSQL, é necessário configurar o ambiente d
 
 ## 2. Exemplos (Como Usar)
 
-#### Exemplo Básico (Hello World em SQL):
+### Exemplo Básico (Hello World em SQL):
 
 ```sql
 -- Criação de uma tabela simples
@@ -34,15 +34,15 @@ INSERT INTO exemplo (mensagem) VALUES ('Olá, mundo!');
 SELECT * FROM exemplo;
 ```
 
-#### Exemplo de Persistência (local e servidor):
+### Exemplo de Persistência (local e servidor):
 
-##### Persistência Local (Utilizando psql):
+#### Persistência Local (Utilizando psql):
 
 1. Abra o console do PostgreSQL (psql).
 2. Conecte-se ao servidor digitando `\c nome_do_banco_de_dados`.
 3. Execute comandos SQL para interagir com o banco de dados.
 
-##### Persistência no Servidor (Utilizando uma linguagem de programação, como Python com psycopg2):
+#### Persistência no Servidor (Utilizando uma linguagem de programação, como Python com psycopg2):
 
 ```python
 import psycopg2
@@ -55,7 +55,7 @@ conn = psycopg2.connect(
     host="localhost"
 )
 
-### #  Criando um cursor para executar comandos SQL
+## #  Criando um cursor para executar comandos SQL
 cur = conn.cursor()
 
 # Exemplo de inserção de dados
@@ -73,7 +73,7 @@ cur.close()
 conn.close()
 ```
 
-#### Exemplo que envolva comunicação com servidor:
+### Exemplo que envolva comunicação com servidor:
 
 Para um exemplo de comunicação com o servidor, considere uma aplicação web que interage com o PostgreSQL para armazenar e recuperar dados de usuários. Aqui está um exemplo simplificado em Python utilizando Flask e psycopg2:
 
