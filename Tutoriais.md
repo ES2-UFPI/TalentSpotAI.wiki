@@ -2,6 +2,8 @@ Nesta página estão os tutoriais acerca das tecnologias usadas no desenvolvimen
 
 # PostgreSQL
 
+![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/91901787/6c45026f-9cff-4ee9-9c80-73d49183f0ac)
+
 ## 1. Preparação do Ambiente de Trabalho
 
 Para começar a trabalhar com PostgreSQL, é necessário configurar o ambiente de desenvolvimento. Aqui estão os passos básicos:
