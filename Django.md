@@ -85,7 +85,7 @@ python manage.py startapp nome_da_app
 1. Ao determinar as entidades do projeto, é necessário criar tabelas que representem essas entidades no banco de dados. O comando para essa criação é o seguinte:
 
 ```cmd
-python mananage.py makemigrations
+python manage.py makemigrations
 ```
 
 Esse comando irá mostrar a estrutura de classes definidas no arquivo models.py e criará arquivos de migração de cada classe.
