@@ -24,7 +24,7 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/21c03ccd-0fd8-4d10-a209-f0c708ce8431)
 
-### 1.3 Como utilizar as funcionalidades de um projeto no Figma:
+### 1.3 Funcionalidades básicas de um projeto no Figma:
 
 1. **Topo da tela**:
 
@@ -46,6 +46,11 @@ Acesso as páginas [1], onde um projeto pode ter várias páginas. Dentro dessas
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/ac0f35a0-7c16-4f6f-bbfe-125b6461e255)
 
+3. **Direita da tela**:
+
+Nessa parte fica as funcionalidades de Design [1], que é responsável pela posição e coloração de cada Layer, enquanto a Prototipação [2] é é responsável pela coloração do fundo de cada Layer e o modelo, como por exemplo projeto para um android.
+
+![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/7693ea59-bfa5-4b5b-8b35-ae772e8cf7c3)
 
 # Vídeos
 ### Link do vídeo Figma: (Pendente).
