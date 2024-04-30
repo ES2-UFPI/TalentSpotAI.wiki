@@ -59,7 +59,7 @@ conn = psycopg2.connect(
     host="localhost"
 )
 
-## #  Criando um cursor para executar comandos SQL
+#  Criando um cursor para executar comandos SQL
 cur = conn.cursor()
 
 # Exemplo de inserção de dados
