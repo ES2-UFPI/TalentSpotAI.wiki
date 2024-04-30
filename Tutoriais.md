@@ -8,3 +8,5 @@ Nesta página estão os tutoriais acerca das tecnologias usadas no desenvolvimen
 * [PostgreSQL](https://github.com/ES2-UFPI/TalentSpotAI/wiki/PostgreSQL)
 
 * [TanStack Query](https://github.com/ES2-UFPI/TalentSpotAI/wiki/TanStack-Query)
+
+* [ESLint](https://github.com/ES2-UFPI/TalentSpotAI/wiki/ESLint)
