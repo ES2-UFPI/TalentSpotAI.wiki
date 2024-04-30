@@ -18,7 +18,11 @@ Para começar a trabalhar com PostgreSQL, é necessário configurar o ambiente d
 
 4. Para verificar se o PostgreSQL foi instalado corretamente, abra o console do PostgreSQL (psql) ou utilize uma ferramenta gráfica como pgAdmin para se conectar ao servidor.
 
-## 2. Exemplos de Como Usar
+## 2. Integração com o Render
+
+A definir
+
+## 3. Exemplos de Como Usar
 
 ### Exemplo Básico (Hello World em SQL):
 
@@ -119,7 +123,7 @@ if __name__ == '__main__':
     app.run(debug=True)
 ```
 
-## 3. Outros Comandos Presentes no PostgreSQL
+## 4. Outros Comandos Presentes no PostgreSQL
 
 Os comandos a seguir são aqueles mais comumente usados.
 
@@ -207,3 +211,5 @@ Os comandos a seguir são aqueles mais comumente usados.
     ALTER TABLE nome_da_tabela ADD nome_da_coluna tipo_de_dado;
     ```
 
+# Vídeos
+### Link do vídeo PostgreSQL: Não consegui executar na minha máquina, tentarei mais tarde
