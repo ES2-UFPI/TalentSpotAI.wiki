@@ -51,7 +51,7 @@ python --version
 pip install django
 ```
 
-2. Para virificar se o Django foi instalado corretamente basta seguir esses seguintes comandos:
+2. Para verificar se o Django foi instalado corretamente basta seguir esses seguintes comandos:
 
 ```cmd
 python
@@ -61,6 +61,8 @@ python
 import Django
 django.VERSION
 ```
+
+## 2. Criando um aplicação Django
 
 # Vídeos
 ### Link do vídeo PostgreSQL:(Pendente)
