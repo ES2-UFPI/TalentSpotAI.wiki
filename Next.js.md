@@ -1,6 +1,6 @@
 # Next.js
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/41177506/e7722064-8ec8-4165-86f0-97084152b5d3)
+![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/41177506/60e9a67d-9136-486e-b708-2806d78c2e08)
 
 ## 1. Preparação do Ambiente de Trabalho
 
