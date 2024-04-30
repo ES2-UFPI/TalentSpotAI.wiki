@@ -52,5 +52,10 @@ Nessa parte fica as funcionalidades de Design [1], que é responsável pela posi
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/7693ea59-bfa5-4b5b-8b35-ae772e8cf7c3)
 
+### 1.4 Configurações básicas de um projeto no Figma:
+
+1. ****:
+
+
 # Vídeos
 ### Link do vídeo Figma: (Pendente).
