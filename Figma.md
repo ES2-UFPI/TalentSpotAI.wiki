@@ -6,7 +6,7 @@
 
 Para iniciar o uso da plataforma é necessário criar uma conta e um projeto. Aqui estão os passos básicos:
 
-### 1.1 Criação de conta na plataforma:
+### 1.1 Criação de conta na plataforma
 
 1. Crie a conta pelo site oficial do Figma: [https://www.figma.com/](https://www.figma.com/).
 
@@ -14,7 +14,7 @@ Para iniciar o uso da plataforma é necessário criar uma conta e um projeto. Aq
 
 Pode ser realizado cadastro tanto com um email e uma senha ou diretamente com uma conta google.
 
-### 1.2 Criando um novo projeto:
+### 1.2 Criando um novo projeto
 
 1. Clique em "Drafs" a esquerda da tela e logo em seguida em "+ Design File", que pode ser encontrado no canto superior direito da tela.
 
@@ -24,33 +24,34 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/21c03ccd-0fd8-4d10-a209-f0c708ce8431)
 
-### 1.3 Funcionalidades básicas de um projeto no Figma:
+### 1.3 Funcionalidades básicas de um projeto no Figma
 
-1. **Topo da tela**:
+1. Menu:
 
-Pode ser encontrado no canto superior esquerdo o Menu Principal [1] e a Barra de ferramentas [2].
+Pode ser encontrado opções de abertura, salvamento e exportação de arquivos.
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/d1763cf6-50cf-4358-a7b8-1e1aa77a4258)
+2. Ferramentas:
 
-O Menu principal contém várias categorias de ferramentas e opções, incluindo File (Arquivo), Quick actions (Ações rápidas), Edit (Editar), View (Visualizar), Object (Objeto), Vector (Vetor), Plugins, Arrange (Organizar), Preferences (Preferências), e Help and account (Ajuda e conta). 
+Permite acessar rapidamente as ferramentas que provavelmente usará com mais frequência, como mover, enquadrar, formas, caneta e texto.
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/1b2683f3-2a0e-414a-9a69-5df33c9a0282)
+3. Colaboração e Visualização:
 
-O nome do time ou projeto [1] e o nome do arquivo aparecem no topo da tela, juntamente com informações sobre o usuário que está acessando [3] e opções de compartilhamento do projeto [4].
+Opção de compartilhamento de arquivos, visualização de quem esta visualizando aquele arquivo em questão em tempo real, além de opções de visualização e zoom.
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/c201ddbc-10ea-4cea-8d5f-2e64b79b32fe)
+4. Camadas: 
 
-2. **Esquerda da tela**:
+São os elementos do arquivo, listados por páginas, quadros e grupos.
 
-Acesso as Pages (Páginas) [1], onde um projeto pode ter várias páginas. Dentro dessas páginas os Layers (Camadas) [2] e os Assets ([3].
+5. Tela:
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/ac0f35a0-7c16-4f6f-bbfe-125b6461e255)
+Onde o design é feito.
 
-3. **Direita da tela**:
+6. Propriedades:
 
-Nessa parte fica as funcionalidades de Design [1] e o Prototype (Protótipo) [2].
+Informações contextuais e configuraões para qualquer objeto selecionado. Tendo como opção a guia Desing e Protótipo.
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/7693ea59-bfa5-4b5b-8b35-ae772e8cf7c3)
+![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/6b79d70c-e49d-4946-8dfb-fb8601f1790e)
+
 
 ### 1.4 Configurações básicas de um projeto no Figma:
 
