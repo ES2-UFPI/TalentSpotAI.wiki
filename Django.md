@@ -117,4 +117,9 @@ python manage.py flush
 ```
 
 # Vídeos
-### Link do vídeo Django:
+### Tutorial para instalação e comandos básicos do Django
+
+https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/edcefe85-7823-4277-b053-eb23ac64be7e
+
+
+
