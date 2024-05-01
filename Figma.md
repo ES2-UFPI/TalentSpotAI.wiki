@@ -61,4 +61,6 @@ Com isso, a tela para a edição do novo projeto será aberta.
 4. **Ctrl** + **Shift** + **[**: mover para a camada de tras
 
 # Vídeos
-### Link do vídeo Figma: (Pendente).
+### Tutorial para a utilização do Figma
+
+https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/2b387aa8-c955-4b94-a7a7-8cf1adb91e0d
