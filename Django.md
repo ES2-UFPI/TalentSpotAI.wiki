@@ -117,10 +117,4 @@ python manage.py flush
 ```
 
 # Vídeos
-### Link do vídeo PostgreSQL:
-
-<iframe width="560" height="315" 
-src="https://youtu.be/4MZ3_xv4h4U"  
-frameborder="0"  
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"  
-allowfullscreen></iframe> 
+### Link do vídeo Django:
