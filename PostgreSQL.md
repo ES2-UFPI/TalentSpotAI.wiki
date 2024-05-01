@@ -226,4 +226,4 @@ Os comandos a seguir são aqueles mais comumente usados.
     ```
 
 # Vídeos
-### Link do vídeo PostgreSQL: Não consegui executar na minha máquina, tentarei mais tarde
+### Link do vídeo PostgreSQL: https://drive.google.com/file/d/1b_28ktjcowtbVPx4B3OtSJ18T-KyKdwk/view?usp=sharing
