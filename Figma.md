@@ -40,12 +40,25 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 6. Propriedades: Informações contextuais e configuraões para qualquer objeto selecionado. Tendo como opção a guia Desing e Protótipo.
 
+### 1.4 Ferramentas básicas do Figma
 
+1. Moldura: Clique em Frame ou aperte a tecla **F**, então aparecerá a opção para a criação de moldura, sendo um modelo de moldura jpa existente como o tipo de tela de um a aparelho especifico (Android) ou selecionar na tela e arrastar ate o tamanho desejado.
 
-### 1.4 Configurações básicas de um projeto no Figma:
+2. Zoom: Para aumentar e dimunuir o tamanho da tela, basta utilizar a tecla **Ctrl** + tecla **+** (aumentar) ou tecla **-** (diminuir), ou tecla **Ctrl** + scrool do mouse.
 
-1. ****:
+3. Camada de texto: Para criar uma camada de texto, basta ir em Text, que esta nas ferramentar na parte superior a tela e selecionar o local que deseja colocar.
 
+4. Colocar formas: Na parte de ferramentas, ao lado direito de Frames, existe uma lista de formatos que podem ser utilizados para a criação do design do projeto.
+
+### 1.4 Atalhos no Figma
+
+1. **Ctrl** + **]**: mover uma camada para frente
+
+2. **Ctrl** + **Shift** + ]: mover para a camada da frente
+
+3. **Ctrl** + **[**: mover uma camada para tras
+
+4. **Ctrl** + **Shift** + [: mover para a camada de tras
 
 # Vídeos
 ### Link do vídeo Figma: (Pendente).
