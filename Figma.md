@@ -26,29 +26,17 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 ### 1.3 Funcionalidades básicas de um projeto no Figma
 
-1. Menu:
+1. Menu: Pode ser encontrado opções de abertura, salvamento e exportação de arquivos.
 
-Pode ser encontrado opções de abertura, salvamento e exportação de arquivos.
+2. Ferramentas: Permite acessar rapidamente as ferramentas que provavelmente usará com mais frequência, como mover, enquadrar, formas, caneta e texto.
 
-2. Ferramentas:
+3. Colaboração e Visualização: Opção de compartilhamento de arquivos, visualização de quem esta visualizando aquele arquivo em questão em tempo real, além de opções de visualização e zoom.
 
-Permite acessar rapidamente as ferramentas que provavelmente usará com mais frequência, como mover, enquadrar, formas, caneta e texto.
+4. Camadas: São os elementos do arquivo, listados por páginas, quadros e grupos.
 
-3. Colaboração e Visualização:
+5. Tela: Onde o design é feito.
 
-Opção de compartilhamento de arquivos, visualização de quem esta visualizando aquele arquivo em questão em tempo real, além de opções de visualização e zoom.
-
-4. Camadas: 
-
-São os elementos do arquivo, listados por páginas, quadros e grupos.
-
-5. Tela:
-
-Onde o design é feito.
-
-6. Propriedades:
-
-Informações contextuais e configuraões para qualquer objeto selecionado. Tendo como opção a guia Desing e Protótipo.
+6. Propriedades: Informações contextuais e configuraões para qualquer objeto selecionado. Tendo como opção a guia Desing e Protótipo.
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/6b79d70c-e49d-4946-8dfb-fb8601f1790e)
 
