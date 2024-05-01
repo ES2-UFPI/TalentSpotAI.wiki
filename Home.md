@@ -10,7 +10,7 @@ Seja bem-vindo(a) à Wiki do projeto **TalentSpotAI**: uma aplicação voltada �
 
 Técnologias que serão utilizadas na aplicação do projeto.
 
-*[Tutoriais](https://github.com/ES2-UFPI/TalentSpotAI/wiki/Tutoriais)
+* [Tutoriais](https://github.com/ES2-UFPI/TalentSpotAI/wiki/Tutoriais)
 
 # Documentos acerca da aplicação
 * [Levantamento de Requisitos](https://docs.google.com/document/d/1-tpB53frsNiqn4iQmg8fgHbFNJw6sg_fPWCNx5Kv5hc/edit?usp=sharing)
