@@ -26,6 +26,8 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 ### 1.3 Funcionalidades básicas de um projeto no Figma
 
+![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/6b79d70c-e49d-4946-8dfb-fb8601f1790e)
+
 1. Menu: Pode ser encontrado opções de abertura, salvamento e exportação de arquivos.
 
 2. Ferramentas: Permite acessar rapidamente as ferramentas que provavelmente usará com mais frequência, como mover, enquadrar, formas, caneta e texto.
@@ -38,7 +40,6 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 6. Propriedades: Informações contextuais e configuraões para qualquer objeto selecionado. Tendo como opção a guia Desing e Protótipo.
 
-![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/6b79d70c-e49d-4946-8dfb-fb8601f1790e)
 
 
 ### 1.4 Configurações básicas de um projeto no Figma:
