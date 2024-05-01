@@ -54,11 +54,11 @@ Com isso, a tela para a edição do novo projeto será aberta.
 
 1. **Ctrl** + **]**: mover uma camada para frente
 
-2. **Ctrl** + **Shift** + ]: mover para a camada da frente
+2. **Ctrl** + **Shift** + **]**: mover para a camada da frente
 
 3. **Ctrl** + **[**: mover uma camada para tras
 
-4. **Ctrl** + **Shift** + [: mover para a camada de tras
+4. **Ctrl** + **Shift** + **[**: mover para a camada de tras
 
 # Vídeos
 ### Link do vídeo Figma: (Pendente).
