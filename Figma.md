@@ -42,13 +42,13 @@ O nome do time ou projeto [1] e o nome do arquivo aparecem no topo da tela, junt
 
 2. **Esquerda da tela**:
 
-Acesso as páginas [1], onde um projeto pode ter várias páginas. Dentro dessas páginas os Layers [2] e os Assets [3].
+Acesso as Pages (Páginas) [1], onde um projeto pode ter várias páginas. Dentro dessas páginas os Layers (Camadas) [2] e os Assets ([3].
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/ac0f35a0-7c16-4f6f-bbfe-125b6461e255)
 
 3. **Direita da tela**:
 
-Nessa parte fica as funcionalidades de Design [1], que é responsável pela posição e coloração de cada Layer, enquanto a Prototipação [2] é é responsável pela coloração do fundo de cada Layer e o modelo, como por exemplo projeto para um android.
+Nessa parte fica as funcionalidades de Design [1] e o Prototype (Protótipo) [2].
 
 ![image](https://github.com/ES2-UFPI/TalentSpotAI/assets/99369195/7693ea59-bfa5-4b5b-8b35-ae772e8cf7c3)
 
