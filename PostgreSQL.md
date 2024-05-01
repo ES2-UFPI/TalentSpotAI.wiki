@@ -225,5 +225,5 @@ Os comandos a seguir são aqueles mais comumente usados.
     ALTER TABLE nome_da_tabela ADD nome_da_coluna tipo_de_dado;
     ```
 
-# Vídeos
-### Link do vídeo PostgreSQL: https://drive.google.com/file/d/1b_28ktjcowtbVPx4B3OtSJ18T-KyKdwk/view?usp=sharing
+# Vídeo
+### Link do vídeo PostgreSQL, conexão do VS Code com PostgreSQL: https://drive.google.com/file/d/1b_28ktjcowtbVPx4B3OtSJ18T-KyKdwk/view?usp=sharing
