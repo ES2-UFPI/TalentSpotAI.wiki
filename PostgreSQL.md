@@ -44,7 +44,7 @@ Para começar a trabalhar com PostgreSQL, é necessário configurar o ambiente d
 6. **Conecte-se ao Servidor**:
    Agora, você deve ver o servidor que acabou de criar listado no painel esquerdo do PgAdmin. Clique com o botão esquerdo para expandir e, em seguida, clique com o botão direito em "Bancos de Dados" para criar ou gerenciar bancos de dados, tabelas e outras operações.
 
-## 2.Integrando Django com PostgreSQL
+## 2. Integrando Django com PostgreSQL
 Primeiro, você precisa instalar o Django e o psycopg2:
 
 ```bash
