@@ -6,6 +6,12 @@ Seja bem-vindo(a) à Wiki do projeto **TalentSpotAI**: uma aplicação voltada �
 * LUIS HENRIQUE DE OLIVEIRA MENDES - [luishenriqueom](https://github.com/luishenriqueom)
 * THAYSSA FERNANDA RODRIGUES ALVES - [th4yss4](https://github.com/th4yss4)
 
+# Tutoriais
+
+Técnologias que serão utilizadas na aplicação do projeto.
+
+*[Tutoriais](https://github.com/ES2-UFPI/TalentSpotAI/wiki/Tutoriais)
+
 # Documentos acerca da aplicação
 * [Levantamento de Requisitos](https://docs.google.com/document/d/1-tpB53frsNiqn4iQmg8fgHbFNJw6sg_fPWCNx5Kv5hc/edit?usp=sharing)
 * [Arquitetura da Aplicação](https://github.com/ES2-UFPI/TalentSpotAI/wiki/Arquitetura-do-Software)
