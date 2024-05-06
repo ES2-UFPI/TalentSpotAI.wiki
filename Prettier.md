@@ -1,3 +1,27 @@
 # Prettier Tutorial
 
-![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.mundojs.com.br%2F2020%2F04%2F15%2Fo-que-e-o-prettier%2F&psig=AOvVaw26h5feGQwFeXO0C7cFADVO&ust=1714584287009000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLiC66y66oUDFQAAAAAdAAAAABAE)
+![image](https://www.mundojs.com.br/wp-content/uploads/2020/02/prettier.png)
+
+## 1. Instalação:
+
+* Abra o terminal na raiz do seu projeto. 
+* Certifique-se de ter o npm instalado. Você pode verificar digitando npm --version no terminal.
+* Execute o seguinte comando: `npm install --save-dev --save-exact prettier`
+
+## Configuração:
+
+* Após a instalação, crie um arquivo de configuração chamado '.prettierrc' na raiz do seu projeto. Este arquivo será usado para definir as configurações de formatação do Prettier. Aqui está um exemplo básico de configuração:
+```python
+{
+  "semi": false,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "printWidth": 80
+}
+```
+## Execução:
+
+* Você pode executar o Prettier manualmente em arquivos específicos ou em todo o projeto. Para formatar um único arquivo, use o comando: `npx prettier --write caminho/do/seu/arquivo.js`
+* Para formatar todos os arquivos do projeto, você pode usar: `npx prettier --write .`
+
+
