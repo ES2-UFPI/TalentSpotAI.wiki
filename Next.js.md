@@ -113,3 +113,6 @@ Comandos comuns usados no desenvolvimento com Next.js incluem:
    ```
 
 Esse tutorial cobre os fundamentos para iniciar com Next.js, desde a configuração do ambiente até exemplos de uso comuns e comandos úteis para gerenciamento do projeto.
+
+## Vídeo
+[![Tutorial Next.js](https://i3.ytimg.com/vi/3o8MlO7nLGA/maxresdefault.jpg)](https://www.youtube.com/watch?v=3o8MlO7nLGA)
