@@ -14,4 +14,5 @@ Técnologias que serão utilizadas na aplicação do projeto.
 
 # Documentos acerca da aplicação
 * [Levantamento de Requisitos](https://docs.google.com/document/d/1-tpB53frsNiqn4iQmg8fgHbFNJw6sg_fPWCNx5Kv5hc/edit?usp=sharing)
+* [_Product Backlog_](https://docs.google.com/spreadsheets/d/1Bl3te9eOpIz0HHWMG-vE_okauSZjbYfETaCo7wksr7E/edit#gid=0)
 * [Arquitetura da Aplicação](https://github.com/ES2-UFPI/TalentSpotAI/wiki/Arquitetura-do-Software)
