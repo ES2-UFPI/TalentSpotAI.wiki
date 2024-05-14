@@ -18,7 +18,7 @@
 | Data de Término | A definir  |
 | Total de Pontos | A definir  |
 | Duração         | A definir  |
-| Líder           | [luishenriqueom](https://github.com/luishenriqueom)           |
+| Líder           | [EnhoDragneel](https://github.com/EnhoDragneel)           |
 
 ## Papéis
 
