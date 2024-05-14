@@ -30,17 +30,13 @@
 
 ## História Planejada do Sprint
 
-| Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
-|--------------|-----------|--------|--------|-------------|------------|
-|              |           |        |        |             |            |
-|              |           |        |        |             |            |
-|              |           |        |        |             |            |
-|              |           |        |        |             |            |
-|              |           |        |        |             |            |
+| Backlog Item          | Atividade                                               | Issues | Pontos | Responsável                                                     | Finalizada |
+|-----------------------|---------------------------------------------------------|--------|--------|-----------------------------------------------------------------|------------|
+| Cadastro de currículo | Prototipagem e criação de tela de cadastro de currículo |        |        | Lucas Jesus, Thayssa (Front-end) Luis Henrique, Enzo (Back-end) |            |
 
 ## Avaliação do Desempenho
 
-| Membno | Desempenho | Avaliação |
+| Membro | Desempenho | Avaliação |
 |--------|------------|-----------|
 |        |            |           |
 |        |            |           |
