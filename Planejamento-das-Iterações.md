@@ -24,27 +24,28 @@
 
 | Papel | Nome |
 |-------|------|
-|       |      |
-|       |      |
-|       |      |
+|   Desenvolvedor e Revisor    |   [Enzo](https://github.com/EnhoDragneel)   |
+|   Desenvolvedor e Revisor    |   [Lucas Jesus](https://github.com/lucasjssilva)   |
+|    Desenvolvedor e Revisor   |   [Luis Henrique](https://github.com/luishenriqueom)   |
+|   Desenvolvedor e Revisor    |   [Thayssa](https://github.com/th4yss4)  |
 
 ## História Planejada do Sprint
 
 | Backlog Item                 | Atividade                                                          | Issues | Pontos | Responsável                                                     | Finalizada |
 |------------------------------|--------------------------------------------------------------------|--------|--------|-----------------------------------------------------------------|------------|
-| Cadastro de Currículo        | Prototipagem e criação de tela de cadastro de currículo            |        |        | Lucas Jesus, Thayssa (Front-end) Enzo, Luis Henrique (Back-end) |            |
-| Cadastro de Vaga de Emprego  | Prototipagem e criação de tela de cadastro de vagas de emprego     |        |        | Lucas Jesus, Thayssa (Front-end) Enzo, Luis Henrique (Back-end) |            |
-| Classificação dos Candidatos | Análise e associação dos currículos cadastrados à vagas de emprego |        |        | Enzo, Luis Henrique (Back-end)                                  |            |
+| Cadastro de Currículo        | Prototipagem e criação de tela de cadastro de currículo            |        |   5    | [Lucas Jesus](https://github.com/lucasjssilva), [Thayssa](https://github.com/th4yss4) (Front-end) [Enzo](https://github.com/EnhoDragneel), [Luis Henrique](https://github.com/luishenriqueom) (Back-end) |     <ul><li>[ ] </li></ul>       |
+| Cadastro de Vaga de Emprego  | Prototipagem e criação de tela de cadastro de vagas de emprego     |        |   5    | [Lucas Jesus](https://github.com/lucasjssilva), [Thayssa](https://github.com/th4yss4) (Front-end) [Enzo](https://github.com/EnhoDragneel), [Luis Henrique](https://github.com/luishenriqueom) (Back-end) |      <ul><li>[ ] </li></ul>      |
+| Classificação dos Candidatos | Análise e associação dos currículos cadastrados à vagas de emprego |        |    8    | [Enzo](https://github.com/EnhoDragneel), [Luis Henrique](https://github.com/luishenriqueom) (Back-end)                                  |     <ul><li>[ ] </li></ul>       |
 |                              |                                                                    |        |        |                                                                 |            |
 
 ## Avaliação do Desempenho
 
 | Membro | Desempenho | Avaliação |
 |--------|------------|-----------|
-|        |            |           |
-|        |            |           |
-|        |            |           |
-|        |            |           |
+|    [Enzo](https://github.com/EnhoDragneel)    |     A definir       |       A definir    |
+|    [Lucas Jesus](https://github.com/lucasjssilva)    |     A definir       |      A definir     |
+|    [Luis Henrique](https://github.com/luishenriqueom)    |     A definir       |     A definir      |
+|     [Thayssa](https://github.com/th4yss4)   |   A definir         |     A definir      |   
 
 ## Sprint Review
 
