@@ -8,16 +8,17 @@
 ## Histórico de revisões deste documento
 | Data       | Versão | Descrição              | Ator |
 |------------|--------|------------------------|------|
-| 13/05/2024 | 0.1    | Sprint 1: Planejamento |      |
+| 13/05/2024 | 0.1    | Sprint 1: Planejamento |  [Enzo](https://github.com/EnhoDragneel)    |
+| 08/05/2024 | 0.2    | Sprint 2: Planejamento |  [Luis Henrique](https://github.com/Luishenriqueom) |
 
 ## 1° Iteração
 ### Informações da Sprint
 | Descrição       | Valor      |
 |-----------------|------------|
 | Data de Início  | 14/02/2024 |
-| Data de Término | A definir  |
-| Total de Pontos | A definir  |
-| Duração         | A definir  |
+| Data de Término | 28/05/2024  |
+| Total de Pontos |  |
+| Duração         | 14 dias  |
 | Líder           | [EnhoDragneel](https://github.com/EnhoDragneel)           |
 
 ## Papéis
@@ -65,7 +66,24 @@
 
 ***
 ## 2° Iteração
-...
+### Informações da Sprint
+| Descrição       | Valor      |
+|-----------------|------------|
+| Data de Início  | 09/07/2024 |
+| Data de Término | 23/07/2024  |
+| Total de Pontos |  |
+| Duração         | 14 dias  |
+| Líder           | [Luis Henrique](https://github.com/Luishenriqueom)           |
+
+## Papéis
+
+| Papel | Nome |
+|-------|------|
+|   Desenvolvedor e Revisor    |   [Enzo](https://github.com/EnhoDragneel)   |
+|   Desenvolvedor e Revisor    |   [Lucas Jesus](https://github.com/lucasjssilva)   |
+|    Desenvolvedor e Revisor   |   [Luis Henrique](https://github.com/luishenriqueom)   |
+|   Desenvolvedor e Revisor    |   [Thayssa](https://github.com/th4yss4)  |
+
 
 ***
 ## 3° Iteração
