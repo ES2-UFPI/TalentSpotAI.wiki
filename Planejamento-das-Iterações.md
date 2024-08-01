@@ -2,7 +2,7 @@
 
 ## Atalhos
 
-- [1ª Iteração]()
+- [1ª Iteração](https://github.com/ES2-UFPI/TalentSpotAI/wiki/Planejamento-das-Itera%C3%A7%C3%B5es#1-itera%C3%A7%C3%A3o)
 - [2ª Iteração]()
 - [3ª Iteração]()
 
