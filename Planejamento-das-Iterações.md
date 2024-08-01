@@ -45,10 +45,10 @@
 
 | Membro                                             | Desempenho | Avaliação |
 | -------------------------------------------------- | ---------- | --------- |
-| [Enzo](https://github.com/EnhoDragneel)            | A definir  | A definir |
-| [Lucas Jesus](https://github.com/lucasjssilva)     | A definir  | A definir |
-| [Luis Henrique](https://github.com/luishenriqueom) | A definir  | A definir |
-| [Thayssa](https://github.com/th4yss4)              | A definir  | A definir |
+| [Enzo](https://github.com/EnhoDragneel)            | A definir  |    10     |
+| [Lucas Jesus](https://github.com/lucasjssilva)     | A definir  |    10     |
+| [Luis Henrique](https://github.com/luishenriqueom) | A definir  |    10     |
+| [Thayssa](https://github.com/th4yss4)              | A definir  |    10     |
 
 ## Sprint Review
 
@@ -115,10 +115,10 @@
 
 | Membro                                             | Desempenho | Avaliação |
 | -------------------------------------------------- | ---------- | --------- |
-| [Enzo](https://github.com/EnhoDragneel)            | A definir  | A definir |
-| [Lucas Jesus](https://github.com/lucasjssilva)     | A definir  | A definir |
-| [Luis Henrique](https://github.com/luishenriqueom) | A definir  | A definir |
-| [Thayssa](https://github.com/th4yss4)              | A definir  | A definir |
+| [Enzo](https://github.com/EnhoDragneel)            | A definir  |     1     |
+| [Lucas Jesus](https://github.com/lucasjssilva)     | A definir  |     1     |
+| [Luis Henrique](https://github.com/luishenriqueom) | A definir  |     1     |
+| [Thayssa](https://github.com/th4yss4)              | A definir  |     1     |
 
 ## Sprint Review
 
