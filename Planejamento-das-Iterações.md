@@ -124,11 +124,18 @@
 
 ### Planejado
 
-- ...
+- Implementação da Gestão de Candidatos
+- Implementação da Gestão de Empresas
+- Implementação da Currículo
+- Implementação Gestão de Vaga de Emprego
+- Implementação da análise do currículo
 
 ### Implementado
 
-- ...
+- Telas estáticas acerca da gestão do candidato
+- Telas estáticas acerca da gestão de empresas
+- Telas estáticas acerca da gestão do currículo
+- Integração da listagem vagas no lado do usuário
 
 ## Sprint Retrospective
 
@@ -136,7 +143,7 @@
 
 ### Problemas
 
-- ...
+- Ainda há resquícios da desorganização da SPRINT anterior. 
 
 ### Ações
 
