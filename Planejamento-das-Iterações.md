@@ -74,7 +74,7 @@
 - Melhorar a comunicação entre os integrantes.
 - Realizar estudo aprofundado das tecnologias utilizadas, visando melhor proveito das mesmas.
 - Melhorar o planejamento das próximas iterações.
-- Finalizar todos os ítens pendentes.
+- Finalizar todos os itens pendentes.
 
 ---
 
@@ -119,10 +119,10 @@
 
 | Membro                                             | Desempenho | Avaliação |
 | -------------------------------------------------- | ---------- | --------- |
-| [Enzo](https://github.com/EnhoDragneel)            | A definir  |     1     |
-| [Lucas Jesus](https://github.com/lucasjssilva)     | A definir  |     1     |
-| [Luis Henrique](https://github.com/luishenriqueom) | A definir  |     1     |
-| [Thayssa](https://github.com/th4yss4)              | A definir  |     1     |
+| [Enzo](https://github.com/EnhoDragneel)            | Mostrou-se proativo e teve uma participação destacada no projeto.  |     1     |
+| [Lucas Jesus](https://github.com/lucasjssilva)     | Sua participação foi esporádica, com poucas contribuições ao projeto. |     0.7     |
+| [Luis Henrique](https://github.com/luishenriqueom) | Demonstrou proatividade e contribuiu significativamente para o projeto.  |     1     |
+| [Thayssa](https://github.com/th4yss4)              | Embora não tenha se destacado pela proatividade, Thayssa foi colaborativa e prestou ajuda valiosa ao projeto.  |     0.8     |
 
 ## Sprint Review
 
@@ -143,15 +143,13 @@
 
 ## Sprint Retrospective
 
-- ...
-
 ### Problemas
 
 - Ainda há resquícios da desorganização da SPRINT anterior. 
 
 ### Ações
 
-- ...
+- Assegurar que cada membro da equipe tenha clareza sobre suas responsabilidades e tarefas durante a sprint.
 
 ---
 
